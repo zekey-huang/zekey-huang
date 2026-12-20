@@ -23,6 +23,6 @@ I've worked across the stack, from full-stack web apps to AI engineering. <br>
 
 I want to build systems that empower and inspire people to create new experiences with others. <br> 
 
-Curious what I'm building? Check out my website: zekey.com <br>
+Check out my site: zekey.com <br>
 
-Want to chat? Reach out on [LinkedIn](https://linkedin.com/in/zekey-huang)
+Wanna link? Reach out on [LinkedIn](https://linkedin.com/in/zekey-huang)
