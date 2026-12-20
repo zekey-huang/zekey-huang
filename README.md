@@ -1,4 +1,4 @@
-## Hi there 👋
+## My name is Zekey Huang
 
 <!--
 **zekey-huang/zekey-huang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- I am a Computer Science student at Cornell University.
+- I am interested in the application of software technologies to creating social behavior 
+- From full stack engineering to AI engineering, I have worked in varying tech stacks. I dream of a world where people feel empowered to find new things to do. 
+- Curious to see what I am building? Check out my website:
+- Reach out to me on my linkedin 
