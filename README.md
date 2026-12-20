@@ -25,4 +25,4 @@ I want to build systems that empower and inspire people to create new experience
 
 Curious what I'm building? Check out my website: zekey.com
 
-Want to chat? Reach out on LinkedIn: [LinkedIn](https://linkedin.com/in/zekey-huang)
+Want to chat? Reach out on [LinkedIn](https://linkedin.com/in/zekey-huang)
