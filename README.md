@@ -16,8 +16,13 @@ Here are some ideas to get you started:
 -->
 
 I'm a Computer Science student at Cornell University.
+
 I'm interested in building software that brings people together.
+
 I've worked across the stack, from full-stack web apps to AI engineering. 
+
 I want to build systems that empower and inspire people to create new experiences with others. 
+
 Curious what I'm building? Check out my website: zekey.com
+
 Want to chat? Reach out on LinkedIn: [LinkedIn](https://linkedin.com/in/zekey-huang)
