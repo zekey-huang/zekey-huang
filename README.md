@@ -15,14 +15,14 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm a Computer Science student at Cornell University.
+I'm a Computer Science student at Cornell University. <br>
 
-I'm interested in building software that brings people together.
+I'm interested in building software that brings people together. <br>
 
-I've worked across the stack, from full-stack web apps to AI engineering. 
+I've worked across the stack, from full-stack web apps to AI engineering. <br> 
 
-I want to build systems that empower and inspire people to create new experiences with others. 
+I want to build systems that empower and inspire people to create new experiences with others. <br> 
 
-Curious what I'm building? Check out my website: zekey.com
+Curious what I'm building? Check out my website: zekey.com <br>
 
 Want to chat? Reach out on [LinkedIn](https://linkedin.com/in/zekey-huang)
