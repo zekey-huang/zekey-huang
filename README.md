@@ -25,6 +25,6 @@ I want to build systems that empower and inspire people to create new experience
 
 Interested in fintech, sports, and music-entertainment industries. 
 
-Check out my site: zekey.com <br>
+Check out my site: [zekey.com](https://zekey-huang.github.io/pwebsite/) <br>
 
 Wanna link? Reach out on [LinkedIn](https://linkedin.com/in/zekey-huang)
